@@ -6,6 +6,12 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-KCWWFGDW62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 I am a postdoctoral researcher in Electrical and Computer Engineering at the University of Illinois Urbana-Champaign (UIUC) in the <a href="https://stillwell.ece.illinois.edu/">Stillwell Power Group</a>. Broadly speaking, my research is in power electronics. These are the electronic circuits responsible for converting power from one format or magnitude to another. Everyday examples include consumer electronics (think your phone charger), electric vehicle chargers, or microinverters for rooftop solar. My research is grounded in a strong interest in solving large-scale electrification challenges with an emphasis on grid-tied and transportation systems. I specialize in developing a better understanding of conducted electromagnetic interference (EMI), which describes frequency-domain power content in power converters. Conducted EMI is a concern in many application spaces as poor EMI can cause failure of electronic systems.
 
