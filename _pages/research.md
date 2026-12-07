@@ -4,6 +4,12 @@ permalink: /research/
 title: "Research"
 author_profile: true
 ---
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-KCWWFGDW62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
 {% include base_path %}
 
