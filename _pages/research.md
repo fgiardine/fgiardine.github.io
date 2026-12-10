@@ -4,13 +4,6 @@ permalink: /research/
 title: "Research"
 author_profile: true
 ---
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-KCWWFGDW62"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
 {% include base_path %}
 
 This page has some details about my previous research in capacitor-based power converters. I look forward to updating it with my postdoctoral research soon!
